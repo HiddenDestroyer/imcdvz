@@ -1,0 +1,16 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+.DS_Store
+node_modules
+obsolete
+thumbs.db
+yarn-error.log
+.idea
+.vscode
+coverage
+.nyc_output
+dist
+esdocs
+yarn.lock
+pnpm-lock.yaml
+__screenshots__
+.claude

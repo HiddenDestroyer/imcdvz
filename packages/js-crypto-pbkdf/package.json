@@ -1,0 +1,43 @@
+{
+  "name": "js-crypto-pbkdf",
+  "version": "1.0.8",
+  "description": "Universal Module for Password-based Key Derivation Function (PBKDF) in JavaScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "vitest run --coverage",
+    "babel": "cross-env NODE_ENV=production tsc --build ./tsconfig.json",
+    "webpack": "webpack --mode development --config webpack.config.js",
+    "webpack:prod": "webpack --mode production --config webpack.config.js",
+    "build": "rm -rf ./dist && pnpm babel && pnpm webpack:prod",
+    "cleanup": "rm -rf ./dist coverage ./node_modules",
+    "vitest": "vitest run --coverage",
+    "vitest:browser": "vitest run --config ./vitest.browser.config.js",
+    "vitest:watch": "vitest",
+    "vitest:ui": "vitest --ui"
+  },
+  "author": "Jun Kurihara",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/junkurihara/jscu.git"
+  },
+  "bugs": {
+    "url": "https://github.com/junkurihara/jscu/issues"
+  },
+  "homepage": "https://github.com/junkurihara/jscu/tree/master/packages/js-crypto-pbkdf#readme",
+  "keywords": [
+    "crypto",
+    "pbdkf2",
+    "pbkdf1",
+    "pkcs#5",
+    "rfc8018"
+  ],
+  "dependencies": {
+    "js-crypto-hash": "^1.0.8",
+    "js-crypto-hmac": "^1.0.8",
+    "js-encoding-utils": "0.7.3"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
